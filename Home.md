@@ -1,7 +1,7 @@
-# Welcome to ML Container Creator
+## Welcome to ML Container Creator
 Simplify your machine learning deployments on AWS SageMaker
 
-## Quick Start
+### Quick Start
 Generate production-ready SageMaker containers in minutes:
 
 ```
@@ -9,7 +9,7 @@ npm install -g yo generator-ml-container-creator
 yo ml-container-creator
 ```
 
-## Documentation
+### Documentation
 [Roadmap & Feature Requests](https://github.com/orgs/awslabs/projects/217) - See what's coming next and vote on features
 
 Full Documentation: https://awslabs.github.io/ml-container-creator (Under Construction)
@@ -20,7 +20,7 @@ Examples - Sample projects and use cases (Under Construction)
 
 FAQ - Common questions and troubleshooting (Under Construction)
 
-Supported Frameworks
+### Supported Frameworks
 Framework | Model Server | Instance Type | Status (Pending)
 scikit-learn | Flask/FastAPI | CPU/GPU | Stable (Pending)
 XGBoost | Flask/FastAPI | CPU/GPU | Stable (Pending)
