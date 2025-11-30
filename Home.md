@@ -35,7 +35,5 @@ Report Issues: https://github.com/awslabs/ml-container-creator/issues
 
 Community Discussions: https://github.com/awslabs/ml-container-creator/discussions
 
-Contact Maintainers: mailto:ml-container-creator@amazon.com
-
 Made with love by the ML community, for the ML community
 
